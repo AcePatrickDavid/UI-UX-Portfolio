@@ -54,3 +54,26 @@ dialog.addEventListener('close', () => {
         menu.focus();
     }
 });
+
+// ==================== COPY EMAIL ADDRESS ====================
+const copyEmailButton = document.getElementById('copy-email');
+const emailAddress = document.getElementById('email-address');
+const copyFeedback = document.getElementById('copy-feedback');
+let copyFeedbackTimeout;
+
+if (copyEmailButton && emailAddress && copyFeedback) {
+    copyEmailButton.addEventListener('click', async () => {
+        try {
+            await navigator.clipboard.writeText(emailAddress.textContent.trim());
+            copyFeedback.textContent = 'Copied!';
+            copyEmailButton.title = 'Email copied';
+        } catch (error) {
+            copyFeedback.textContent = 'Please copy the email manually.';
+        }
+        clearTimeout(copyFeedbackTimeout);
+        copyFeedbackTimeout = setTimeout(() => {
+            copyFeedback.textContent = '';
+            copyEmailButton.title = 'Copy email address';
+        }, 2000);
+    });
+}
