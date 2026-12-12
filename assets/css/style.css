@@ -138,31 +138,22 @@ p {
 
 /* ==================== HERO ==================== */
 .hero {
-    padding: 64px 0 var(--section);
+    padding: 64px 0 80px;
 }
-.hero-meta {
+.hero .hero-meta {
+    align-items: center;
     margin-bottom: 36px;
 }
 h1 em {
     font-style: normal;
     color: var(--accent);
 }
-.hero-note {
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    gap: 8px;
-    color: var(--accent);
-    margin: 8px 5% 24px 0;
-}
-.hero-note .handwriting {
-    transform: rotate(-4deg);
-}
 .hero-bottom {
-    display: grid;
-    grid-template-columns: minmax(0, 2fr) minmax(180px, 1fr);
-    gap: 64px;
-    align-items: end;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
+    margin-top: 32px;
 }
 .hero-copy {
     max-width: 680px;
@@ -173,26 +164,49 @@ h1 em {
 .intro {
     font-size: 20px;
 }
-.hero-actions {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 14px;
-    justify-self: end;
-}
+/* Availability status */
 .availability {
-    display: flex;
+    display: inline-flex;
     align-items: center;
-    gap: 9px;
+    gap: 8px;
     color: var(--accent);
-    font-size: 14px;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0;
     margin: 0;
 }
 .availability span {
+    flex-shrink: 0;
     width: 7px;
     height: 7px;
     background: var(--accent);
     border-radius: 50%;
+}
+/* Editorial call to action */
+.hero-actions {
+    display: flex;
+    align-items: center;
+}
+.hero-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 24px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--accent);
+    color: var(--ink);
+    font-size: 15px;
+    font-weight: 500;
+    transition: color var(--speed);
+}
+.hero-cta span {
+    color: var(--accent);
+    transition: transform var(--speed);
+}
+.hero-cta:hover {
+    color: var(--accent);
+}
+.hero-cta:hover span {
+    transform: translateY(4px);
 }
 
 /* ==================== SHARED COMPONENTS ==================== */
@@ -450,11 +464,8 @@ dialog h2 {
     .about-grid {
         gap: 40px;
     }
-    .hero-bottom {
-        gap: 32px;
-    }
     .hero {
-        padding-top: 48px;
+        padding: 48px 0 72px;
     }
 }
 
@@ -493,31 +504,31 @@ dialog h2 {
         display: flex;
     }
     .hero {
-        padding-top: 36px;
+        padding: 36px 0 56px;
     }
-    .hero-meta {
+    .hero .hero-meta {
         font-size: 10px;
         margin-bottom: 28px;
     }
     .desktop-break {
         display: none;
     }
-    .hero-note {
-        margin-right: 0;
-        margin-bottom: 24px;
-    }
-    .hero-note svg {
-        width: 44px;
-    }
     .handwriting {
         font-size: 24px;
     }
-    .hero-bottom, .projects, .about-grid, .contact-grid {
+    .projects, .about-grid, .contact-grid {
         grid-template-columns: 1fr;
         gap: 28px;
     }
-    .hero-actions {
-        justify-self: start;
+    .hero-bottom {
+        margin-top: 24px;
+        gap: 24px;
+    }
+    .availability {
+        font-size: 11px;
+    }
+    .hero-cta {
+        font-size: 14px;
     }
     .intro {
         font-size: 18px;
@@ -568,7 +579,7 @@ dialog h2 {
         transition: none !important;
         animation: none !important;
     }
-    .project-link:hover img, .project-link:focus-visible img, .project-link:hover .arrow, .button:hover span {
+    .project-link:hover img, .project-link:focus-visible img, .project-link:hover .arrow, .button:hover span, .hero-cta:hover span {
         transform: none;
     }
 }
