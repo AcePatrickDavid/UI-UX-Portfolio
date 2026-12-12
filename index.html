@@ -4,11 +4,16 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="Ace David — UI/UX designer focused on enterprise systems and mobile experiences.">
+        <meta property="og:type" content="website">
+        <meta property="og:title" content="Ace David — UI/UX Designer">
+        <meta property="og:description" content="Enterprise web and mobile design, reusable components and case studies.">
+        <meta name="twitter:card" content="summary">
         <title>Ace David — UI/UX Designer</title>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&amp;family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
         <link rel="icon" type="image/svg+xml" href="assets/images/ace-logo.svg">
+        <script src="assets/js/theme.js"></script>
         <link rel="stylesheet" href="assets/css/style.css">
         <script src="assets/js/main.js" defer></script>
     </head>
@@ -22,7 +27,7 @@
                     <img class="brand-logo" src="assets/images/ace-logo.svg" alt="" width="30" height="30">
                     <span class="brand-name">ace david<span>.</span></span>
                 </a>
-                <button class="menu" type="button" aria-expanded="false" aria-controls="navlinks" aria-label="Toggle navigation">☰</button>
+                <div class="nav-controls"><button class="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false">☾</button><button class="menu" type="button" aria-expanded="false" aria-controls="navlinks" aria-label="Toggle navigation">☰</button></div>
                 <div class="navlinks" id="navlinks">
                     <a href="#work">Work</a>
                     <a href="#about">About</a>
@@ -56,7 +61,7 @@
                 </h1>
                 <div class="hero-bottom">
                     <div class="hero-copy">
-                        <p class="intro">My experience includes designing enterprise web and mobile applications and developing reusable design system components. I approach design with curiosity and attention to detail, balancing functionality with visual design.</p>
+                        <p class="intro">With experience in enterprise web and mobile applications, I design intuitive interfaces, simplify complex workflows and build reusable design components.</p>
                     </div>
                     <div class="hero-actions">
                         <a class="hero-cta" href="#work">
@@ -69,44 +74,35 @@
             <!-- ==================== SELECTED WORK ==================== -->
             <section class="section" id="work" aria-labelledby="work-title">
                 <div class="section-meta"><span>01 / PORTFOLIO</span><span>2025 — 2026</span></div>
-                <h2 id="work-title">Selected work.</h2>
-                <p class="section-description">A closer look at what I've been working on.</p>
+                <h2 id="work-title">Design projects.</h2>
+                <p class="section-description">A collection of web and mobile interfaces I designed during my time at NSPIRE.</p>
                 <div class="projects">
                     <article class="project">
-                        <button class="project-link" data-pending="HR System case study" aria-label="View HR System case study">
-                            <span class="preview prime">
-                                <span class="preview-label">01 / DESKTOP</span>
-                                <img src="assets/images/primehr.svg" alt="Illustrative desktop interface placeholder for HR System" width="800" height="520">
+                        <a class="project-link" href="hr-system.html" aria-label="View HR System">
+                            <span class="design-print">
+                                <span class="preview prime actual-cover"><span class="preview-label">FIG. 01</span><img src="assets/images/hr-cover.webp" alt="Actual Applicants interface design" width="1000" height="563" loading="lazy"></span>
+                                <span class="print-caption"><span>DESKTOP / CASE STUDY</span><span>01</span></span>
                             </span>
-                            <span class="project-info">
-                                <span><span class="project-title">HR System</span><span class="project-description">Enterprise HR Management System</span><small>Desktop Web · Case Study</small></span>
-                                <span class="arrow" aria-hidden="true">↗</span>
-                            </span>
-                        </button>
+                            <span class="project-info"><span class="project-title">HR System</span><span class="arrow" aria-hidden="true">↗</span></span>
+                        </a>
                     </article>
                     <article class="project">
-                        <button class="project-link" data-pending="Human Capital case study" aria-label="View Human Capital case study">
-                            <span class="preview one">
-                                <span class="preview-label">02 / MOBILE</span>
-                                <img src="assets/images/onehr.svg" alt="Illustrative mobile interface placeholders for Human Capital" width="800" height="520">
+                        <a class="project-link" href="human-capital-mobile.html" aria-label="View Human Capital Mobile">
+                            <span class="design-print">
+                                <span class="preview one"><span class="preview-label">FIG. 02</span><img src="assets/images/onehr.svg" alt="Illustrative Human Capital Mobile preview"></span>
+                                <span class="print-caption"><span>MOBILE / CASE STUDY IN PROGRESS</span><span>02</span></span>
                             </span>
-                            <span class="project-info">
-                                <span><span class="project-title">Human Capital</span><span class="project-description">Mobile Human Resource Management</span><small>Mobile App · Collaborative Case Study</small></span>
-                                <span class="arrow" aria-hidden="true">↗</span>
-                            </span>
-                        </button>
+                            <span class="project-info"><span class="project-title">Human Capital Mobile</span><span class="arrow" aria-hidden="true">↗</span></span>
+                        </a>
                     </article>
                     <article class="project project-wide">
-                        <button class="project-link" data-pending="Selected Interfaces gallery" aria-label="View Selected Interfaces gallery">
-                            <span class="preview collection">
-                                <span class="preview-label">03 / DESIGN COLLECTION</span>
-                                <img src="assets/images/selected-interfaces.svg" alt="Illustrative collection of interface layouts; temporary artwork" width="1200" height="500">
+                        <a class="project-link" href="design-collection.html" aria-label="View Design Collection">
+                            <span class="design-print">
+                                <span class="preview collection"><span class="preview-label">FIG. 03</span><img src="assets/images/selected-interfaces.svg" alt="Illustrative Design Collection preview"></span>
+                                <span class="print-caption"><span>DESIGN WORK / SELECTED EXAMPLES</span><span>03</span></span>
                             </span>
-                            <span class="project-info">
-                                <span><span class="project-title">Selected Interfaces</span><span class="project-description">A curated collection of interface designs across different systems and projects.</span><small>Web Design · Application Design · UI Collection</small></span>
-                                <span class="arrow" aria-hidden="true">↗</span>
-                            </span>
-                        </button>
+                            <span class="project-info"><span class="project-title">Design Collection</span><span class="arrow" aria-hidden="true">↗</span></span>
+                        </a>
                     </article>
                 </div>
             </section>
@@ -116,8 +112,8 @@
                 <div class="section-meta">02 / A LITTLE ABOUT ME</div>
                 <div class="about-grid">
                     <figure class="photo-frame">
-                        <div class="portrait">
-                            <img src="assets/images/ace.jpg" alt="Portrait of Ace Patrick P. David" class="about-photo" loading="lazy">
+                        <div class="portrait"><span class="portrait-placeholder">Your photograph</span>
+                            <img src="assets/images/ace.webp" alt="Portrait of Ace Patrick P. David" class="about-photo" loading="lazy" onerror="this.hidden=true">
                         </div>
                         <figcaption class="handwriting">That's me!</figcaption>
                     </figure>
@@ -126,6 +122,11 @@
                         <p>I'm Ace Patrick P. David. My background in Information Technology shaped how I approach design. I'm interested in both how things look and how they work.</p>
                         <p>I enjoy exploring different solutions, paying attention to the little details, and learning something new along the way.</p>
                         <p>Away from my desk, I enjoy getting lost in a good story, whether it's in a book or a video game.</p>
+                        <div class="experience-record">
+                            <span class="section-meta">PREVIOUS EXPERIENCE</span>
+                            <h3>Assistant Junior UI/UX Designer</h3>
+                            <div class="experience-meta"><span>NSPIRE Inc.</span><span>Sep 2025 — Nov 2026</span></div>
+                        </div>
                         <a class="text-link text-button" href="assets/documents/Ace-Patrick-David-Resume.pdf" target="_blank" rel="noopener noreferrer">View my resume ↗</a>
                     </div>
                 </div>
@@ -186,14 +187,5 @@
             </div>
         </footer>
 
-        <!-- ==================== TEMPORARY PREVIEW DIALOG ==================== -->
-        <dialog id="pending" aria-labelledby="pending-title" aria-describedby="pending-message">
-            <form method="dialog">
-                <p class="section-meta">PORTFOLIO PREVIEW</p>
-                <h2 id="pending-title">Coming soon</h2>
-                <p id="pending-message"></p>
-                <button class="button" autofocus>Close</button>
-            </form>
-        </dialog>
     </body>
 </html>
