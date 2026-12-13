@@ -55,3 +55,11 @@ Main chapter and process numbering retained; design decisions use category label
 
 ### Applicants final polish
 Aligned comparison frames, replaced review icon, grouped selection states after interaction, clarified SA-requested action removal, removed four unnecessary lightbox triggers and duplicate form links, expanded form viewer and restored scrollbar. Chromium local navigation blocked in test environment; visual and runtime checks not verified.
+
+### Approval Sequence case study
+Completed the editorial module narrative with selected original Figma frames, optimized WebP previews, conceptual configuration architecture and request navigation, and updated development outcome. All supplied original frames are retained. The organization empty-state export and selected employee picker export were not present in this archive; the case study uses the available populated organization workspace and employee selection interface instead. No sequence dialog or interactive reordering demonstration is included.
+
+## Public launch
+Projects 2 and 3 are non-interactive on the homepage. Their public routes show a noindex coming-soon page. Original draft pages are supplied separately, outside the deployment archive. The HR case study links back to the work section. CNAME specifies acedavid.com; GitHub Pages and DNS configuration must be verified separately.
+
+Final HR polish: connected architecture, interactive navigation comparison, responsive group timeline, balanced outcomes and wider reflection. Status wording retained pending confirmation.

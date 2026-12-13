@@ -1124,3 +1124,26 @@ dialog h2 {
         to { opacity: 1; translate: none; }
     }
 }
+
+/* ==================== UNPUBLISHED PROJECTS ==================== */
+.project-pending { cursor: default; }
+.project-pending .folder-note {
+    position: absolute;
+    z-index: 3;
+    top: 12%;
+    right: 7%;
+    display: grid;
+    gap: 3px;
+    padding: 12px 14px;
+    max-width: 85%;
+    background: #f5e6a8;
+    color: #40391f;
+    box-shadow: 2px 4px 8px #0003;
+    transform: rotate(4deg);
+    font-size: 11px;
+    line-height: 1.4;
+}
+.folder-note strong { font-size: 15px; font-weight: 600; }
+.home-page .project-pending:hover .folder-paper-cover { transform: rotate(-3deg); }
+.home-page .project-pending:hover .folder-paper-secondary { transform: rotate(4deg); }
+.home-page .project-pending:hover .folder-front { border-color: var(--folder-line); }
