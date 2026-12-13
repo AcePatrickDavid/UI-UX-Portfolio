@@ -55,3 +55,13 @@ if (copyEmailButton && emailAddress && copyFeedback) {
         }, 2000);
     });
 }
+
+// ==================== ARCHIVAL PORTRAIT ====================
+const portraitReveal = document.querySelector('.portrait-reveal');
+if (portraitReveal) {
+    const photoFrame = portraitReveal.closest('.photo-frame');
+    portraitReveal.addEventListener('click', () => {
+        const revealed = photoFrame.classList.toggle('is-revealed');
+        portraitReveal.setAttribute('aria-expanded', String(revealed));
+    });
+}

@@ -11,13 +11,13 @@
         <title>Ace David — UI/UX Designer</title>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&amp;family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
         <link rel="icon" type="image/svg+xml" href="assets/images/ace-logo.svg">
         <script src="assets/js/theme.js"></script>
         <link rel="stylesheet" href="assets/css/style.css">
         <script src="assets/js/main.js" defer></script>
     </head>
-    <body id="top">
+    <body id="top" class="home-page">
         <a class="skip" href="#main">Skip to content</a>
 
         <!-- ==================== NAVIGATION ==================== -->
@@ -45,23 +45,12 @@
                     <p class="availability"><span aria-hidden="true"></span> Available for work</p>
                 </div>
                 <h1 id="hero-title">
-                    <span class="hero-greeting">Hi, I'm <svg class="hero-signature" viewBox="0 0 135 90" role="img" aria-label="Ace.">
-                        <g transform="rotate(-5 65 45)">
-                            <path class="signature-stroke" pathLength="1" stroke-width="4.6" style="--duration: .17s; --delay: .075s;" d="M5 65 Q14 44 28 15"/>
-                            <path class="signature-stroke" pathLength="1" stroke-width="4.1" style="--duration: .145s; --delay: .275s;" d="M28 15 Q33 36 39 64"/>
-                            <path class="signature-stroke" pathLength="1" stroke-width="3.4" style="--duration: .095s; --delay: .46s;" d="M12 46 Q28 42 43 43"/>
-                            <path class="signature-stroke" pathLength="1" stroke-width="4.1" style="--duration: .215s; --delay: .595s;" d="M68 37 C64 28 51 34 47 45 C40 65 56 68 72 54"/>
-                            <path class="signature-stroke" pathLength="1" stroke-width="3.8" style="--duration: .245s; --delay: .82s;" d="M72 49 C86 49 96 38 89 34 C81 28 69 42 73 54 C77 66 91 64 103 53"/>
-                            <circle class="signature-period" cx="111.5" cy="61.3" r="2.6"/>
-                            <path class="signature-stroke" pathLength="1" stroke-width="2.5" style="--duration: .225s; --delay: 1.24s;" d="M5 79 Q59 67 123 75"/>
-                            <path class="signature-stroke" pathLength="1" stroke-width="1.7" style="--duration: .12s; --delay: 1.475s;" d="M123 75 Q77 73 27 82"/>
-                        </g>
-                    </svg></span>
+                    <span class="hero-greeting">Hi, I'm Ace.</span>
                     <span class="hero-role">A UI/UX designer<br class="desktop-break"> based in the Philippines.</span>
                 </h1>
                 <div class="hero-bottom">
                     <div class="hero-copy">
-                        <p class="intro">With experience in enterprise web and mobile applications, I design intuitive interfaces, simplify complex workflows and build reusable design components.</p>
+                        <p class="intro">With experience in enterprise web applications and responsive interfaces, I design intuitive interfaces, simplify complex workflows and build reusable design components.</p>
                     </div>
                     <div class="hero-actions">
                         <a class="hero-cta" href="#work">
@@ -76,32 +65,59 @@
                 <div class="section-meta"><span>01 / PORTFOLIO</span><span>2025 — 2026</span></div>
                 <h2 id="work-title">Design projects.</h2>
                 <p class="section-description">A collection of web and mobile interfaces I designed during my time at NSPIRE.</p>
-                <div class="projects">
+                <div class="projects folder-grid">
                     <article class="project">
-                        <a class="project-link" href="hr-system.html" aria-label="View HR System">
-                            <span class="design-print">
-                                <span class="preview prime actual-cover"><span class="preview-label">FIG. 01</span><img src="assets/images/hr-cover.webp" alt="Actual Applicants interface design" width="1000" height="563" loading="lazy"></span>
-                                <span class="print-caption"><span>DESKTOP / CASE STUDY</span><span>01</span></span>
+                        <a class="project-link project-folder" href="hr-system.html" aria-label="View HR System">
+                            <span class="folder-tab" aria-hidden="true">01 / PROJECT</span>
+                            <span class="folder-back" aria-hidden="true"></span>
+                            <span class="folder-paper folder-paper-secondary" aria-hidden="true"></span>
+                            <span class="folder-paper folder-paper-cover">
+                                <img src="assets/images/hr-cover.webp" alt="Actual Applicants interface design" loading="lazy">
                             </span>
-                            <span class="project-info"><span class="project-title">HR System</span><span class="arrow" aria-hidden="true">↗</span></span>
+                            <span class="folder-front">
+                                <span class="folder-label">
+                                    <span class="folder-platform">Web application</span>
+                                    <span class="project-title">HR System</span>
+                                    <span class="folder-category">Enterprise UI/UX Design</span>
+                                </span>
+                                <span class="folder-arrow" aria-hidden="true">↗</span>
+                            </span>
                         </a>
                     </article>
                     <article class="project">
-                        <a class="project-link" href="human-capital-mobile.html" aria-label="View Human Capital Mobile">
-                            <span class="design-print">
-                                <span class="preview one"><span class="preview-label">FIG. 02</span><img src="assets/images/onehr.svg" alt="Illustrative Human Capital Mobile preview"></span>
-                                <span class="print-caption"><span>MOBILE / CASE STUDY IN PROGRESS</span><span>02</span></span>
+                        <a class="project-link project-folder" href="human-capital-mobile.html" aria-label="View Human Capital — Responsive Design">
+                            <span class="folder-tab" aria-hidden="true">02 / PROJECT</span>
+                            <span class="folder-back" aria-hidden="true"></span>
+                            <span class="folder-paper folder-paper-secondary" aria-hidden="true"></span>
+                            <span class="folder-paper folder-paper-cover">
+                                <img src="assets/images/onehr.svg" alt="Illustrative responsive web interface preview" loading="lazy">
                             </span>
-                            <span class="project-info"><span class="project-title">Human Capital Mobile</span><span class="arrow" aria-hidden="true">↗</span></span>
+                            <span class="folder-front">
+                                <span class="folder-label">
+                                    <span class="folder-platform">Responsive web</span>
+                                    <span class="project-title">Human Capital — Responsive Design</span>
+                                    <span class="folder-category">Mobile Responsive Design</span>
+                                </span>
+                                <span class="folder-arrow" aria-hidden="true">↗</span>
+                            </span>
                         </a>
                     </article>
-                    <article class="project project-wide">
-                        <a class="project-link" href="design-collection.html" aria-label="View Design Collection">
-                            <span class="design-print">
-                                <span class="preview collection"><span class="preview-label">FIG. 03</span><img src="assets/images/selected-interfaces.svg" alt="Illustrative Design Collection preview"></span>
-                                <span class="print-caption"><span>DESIGN WORK / SELECTED EXAMPLES</span><span>03</span></span>
+                    <article class="project">
+                        <a class="project-link project-folder" href="design-collection.html" aria-label="View Design Collection">
+                            <span class="folder-tab" aria-hidden="true">03 / PROJECT</span>
+                            <span class="folder-back" aria-hidden="true"></span>
+                            <span class="folder-paper folder-paper-secondary" aria-hidden="true"></span>
+                            <span class="folder-paper folder-paper-cover">
+                                <img src="assets/images/selected-interfaces.svg" alt="Illustrative Design Collection preview" loading="lazy">
                             </span>
-                            <span class="project-info"><span class="project-title">Design Collection</span><span class="arrow" aria-hidden="true">↗</span></span>
+                            <span class="folder-front">
+                                <span class="folder-label">
+                                    <span class="folder-platform">Web &amp; mobile</span>
+                                    <span class="project-title">Design Collection</span>
+                                    <span class="folder-category">Selected UI Designs</span>
+                                </span>
+                                <span class="folder-arrow" aria-hidden="true">↗</span>
+                            </span>
                         </a>
                     </article>
                 </div>
@@ -115,7 +131,7 @@
                         <div class="portrait"><span class="portrait-placeholder">Your photograph</span>
                             <img src="assets/images/ace.webp" alt="Portrait of Ace Patrick P. David" class="about-photo" loading="lazy" onerror="this.hidden=true">
                         </div>
-                        <figcaption class="handwriting">That's me!</figcaption>
+                        <figcaption class="archive-caption"><span>FIG. 01 / PORTRAIT</span><button type="button" class="portrait-reveal" aria-expanded="false" aria-label="Reveal portrait caption"><span class="portrait-name">Ace David</span><span class="portrait-indicator" aria-hidden="true">+</span></button></figcaption>
                     </figure>
                     <div class="about-copy">
                         <h2 id="about-title">A designer who likes figuring things out.</h2>
@@ -171,7 +187,7 @@
                             </a>
                         </div>
                     </div>
-                    <div class="contact-signoff handwriting">
+                    <div class="contact-signoff archive-signoff">
                         <span>Thanks for stopping by.</span>
                         <span>— Ace</span>
                     </div>
@@ -187,5 +203,6 @@
             </div>
         </footer>
 
-    </body>
+        <script defer src="assets/js/scroll-reveal.js"></script>
+</body>
 </html>
