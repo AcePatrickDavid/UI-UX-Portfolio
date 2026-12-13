@@ -13,9 +13,15 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
         <link rel="icon" type="image/svg+xml" href="assets/images/ace-logo.svg">
+        <script>
+            if (window.location.protocol !== 'file:' && window.location.pathname.endsWith('/index.html')) {
+                window.history.replaceState(null, '', window.location.pathname.slice(0, -10) + window.location.search + window.location.hash);
+            }
+        </script>
         <script src="assets/js/theme.js"></script>
         <link rel="stylesheet" href="assets/css/style.css">
         <script src="assets/js/main.js" defer></script>
+        <link rel="canonical" href="https://acedavid.com/">
     </head>
     <body id="top" class="home-page">
         <a class="skip" href="#main">Skip to content</a>
@@ -67,7 +73,7 @@
                 <p class="section-description">A collection of web and mobile interfaces I designed during my time at NSPIRE.</p>
                 <div class="projects folder-grid">
                     <article class="project">
-                        <a class="project-link project-folder" href="hr-system.html" aria-label="View HR System">
+                        <a class="project-link project-folder" href="./hr-system/" aria-label="View HR System">
                             <span class="folder-tab" aria-hidden="true">01 / PROJECT</span>
                             <span class="folder-back" aria-hidden="true"></span>
                             <span class="folder-paper folder-paper-secondary" aria-hidden="true"></span>

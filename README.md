@@ -10,7 +10,7 @@ This portfolio showcases my approach to interface design, workflow improvement a
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| HR System | Enterprise UI/UX design, interface refinement and new module design | Available |
+| [HR System](https://acedavid.com/hr-system/) | Enterprise UI/UX design, interface refinement and new module design | Available |
 | Human Capital — Responsive Design | Responsive enterprise interfaces | Coming soon |
 | Design Collection | Selected interface design work | Coming soon |
 
@@ -27,6 +27,7 @@ The website combines a minimalist editorial layout with a folder-inspired projec
 - Interactive design demonstrations
 - Image previews and scrollable image modals
 - Reduced-motion support
+- Clean directory-based URLs and legacy page redirects
 
 ## Built With
 
@@ -36,6 +37,12 @@ The website combines a minimalist editorial layout with a folder-inspired projec
 - Google Fonts — Manrope and Inter
 - Figma — UI/UX design
 - GitHub Pages — Hosting
+
+## Running Locally
+
+Clone the repository and serve the project root with the Live Server extension in Visual Studio Code. Open the root URL rather than a direct file URL to test directory-based navigation.
+
+No additional dependencies or build process are required.
 
 ## Design Work & Attribution
 
