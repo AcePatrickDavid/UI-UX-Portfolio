@@ -1,0 +1,30 @@
+/* Human Capital — scoped responsive screenshot presentation */
+.hc-case .hc-hero, .hc-case .hc-compare, .hc-case .hc-phone-group {
+    display: grid;
+    gap: 24px;
+    align-items: start;
+    margin: 28px 0 40px;
+}
+.hc-case .hc-hero { grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 0.85fr)); background: var(--hr-panel); padding: 24px; border-radius: 10px; align-items: center; }
+.hc-case .hc-compare { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+.hc-case .hc-phone-group { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); max-width: 800px; margin-inline: auto; }
+.hc-case .case-figure { margin: 0; min-width: 0; }
+.hc-case .hc-image-panel { background: var(--hr-panel); border-radius: 10px; padding: 16px; display: flex; justify-content: center; }
+.hc-case .hc-mobile .hc-image-panel a { max-width: 310px; width: 100%; }
+.hc-case .hc-desktop .hc-image-panel a { width: 100%; }
+.hc-case .hc-image-panel a { display: block; border-radius: 8px; overflow: hidden; cursor: zoom-in; }
+.hc-case .hc-image-panel img { display: block; width: 100%; height: auto; border: 0; border-radius: 8px; box-shadow: none; }
+.hc-case .hc-image-panel .hc-crop { aspect-ratio: auto; }
+.hc-case .hc-mobile .hc-crop { aspect-ratio: 1236 / 2595; }
+.hc-case .hc-desktop .hc-crop { aspect-ratio: 16 / 9; }
+.hc-case .hc-hero .hc-image-panel { padding: 0; }
+.hc-case .case-section h3 { margin-top: 32px; }
+.hc-case .image-viewer.is-tall .image-viewer-scroll { overflow-y: scroll; scrollbar-gutter: stable; }
+.hc-case .image-viewer.is-tall:has(.image-viewer-scroll img[src*="Mobile"]) { width: min(94vw, 560px); }
+.hc-case .image-viewer.is-tall .image-viewer-scroll img { max-height: none; }
+@media (max-width: 767px) {
+    .hc-case .hc-hero { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 12px; gap: 12px; }
+    .hc-case .hc-hero .hc-desktop { grid-column: 1 / -1; }
+    .hc-case .hc-compare { grid-template-columns: 1fr; gap: 16px; }
+    .hc-case .hc-image-panel { padding: 10px; }
+}

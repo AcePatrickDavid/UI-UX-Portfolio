@@ -1127,7 +1127,8 @@ dialog h2 {
 
 /* ==================== UNPUBLISHED PROJECTS ==================== */
 .project-pending { cursor: default; }
-.project-pending .folder-note {
+.project-pending .folder-note,
+.project-in-progress .folder-note {
     position: absolute;
     z-index: 3;
     top: 12%;

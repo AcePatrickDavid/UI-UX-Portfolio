@@ -52,3 +52,7 @@ For professional opportunities, inquiries or collaborations, visit [acedavid.com
 ---
 
 Designed and maintained by Ace Patrick P. David.
+
+## Human Capital draft
+
+The Human Capital folder is now clickable and marked Work in progress. The draft uses the 22 supplied design frames, optimized viewport previews and the shared image viewer. Original PNGs remain available for full-size viewing. Leave application exports, collaborator portfolio URL, outcome and reflection are pending. The draft page retains noindex.

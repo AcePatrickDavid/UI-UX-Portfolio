@@ -25,7 +25,7 @@ if (imageLinks.length && typeof HTMLDialogElement !== 'undefined') {
             viewer.classList.toggle('is-tall', tall);
             image.alt = preview.alt;
             viewer.querySelector('h2').textContent = preview.alt;
-            viewer.querySelector('.image-viewer-hint').textContent = tall ? 'Scroll to view the complete form.' : 'Full image preview';
+            viewer.querySelector('.image-viewer-hint').textContent = tall ? (document.body.classList.contains('hc-case') ? 'Scroll to view the complete screen.' : 'Scroll to view the complete form.') : 'Full image preview';
             const formMatch = tall && new URL(link.href).pathname.match(/\/(add|update)-preview\.webp$/);
             viewer.classList.toggle('is-form-viewport', !!formMatch);
             formViewport.hidden = !formMatch;
